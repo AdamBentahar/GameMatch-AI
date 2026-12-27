@@ -57,4 +57,4 @@ More: [architecture](docs/architecture.md) · [API](docs/api.md) · [AI layer](d
 - An earlier React prototype is kept on the [`react-prototype`](https://github.com/AdamBentahar/GameMatch-AI/tree/react-prototype) branch.
 
 ---
-Built by [Adam Bentahar](https://github.com/AdamBentahar), industrial engineering student at ESITH, with AI coding tools.
+Built by [Adam Bentahar](https://github.com/AdamBentahar), industrial engineering student at ESITH.
